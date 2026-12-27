@@ -1,0 +1,6 @@
+name = "8-player mod"
+version = "1.1.0"
+loader = "4.1.7"
+game = ["8bc760ee0dcf"]
+needs = ["BigCrew.dll"]
+events = []

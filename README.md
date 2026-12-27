@@ -1,0 +1,26 @@
+# Dirt Town Mods
+
+Official mod updates for [Dirt Town Mod Launcher](https://github.com/joshcarterky/dirt-town-mod-launcher). Windows x64, Steam build 27535554 and Dirt Town Mod Loader 4.1.7.
+
+Starting with launcher 1.4.3, open **Settings → Check mods** and approve the download. Select mods in the Garage. Earlier launchers only use their built-in copies. The ZIP is an update for the launcher. Keep it out of the Steam folder.
+
+| Mod | Purpose |
+| --- | --- |
+| Toolbox | In-game settings menu |
+| Blade Scale (PushHUD) | Dozer pass estimates and HUD controls through Toolbox |
+| Long View | Vehicle chase camera zoom up to 300% |
+| Big Bang | Experimental increase to 10 dynamite charges |
+| 8-player mod (big-crew) | Larger multiplayer sessions |
+
+Back up saves before trying experimental mods. Use matching versions with friends. These native plugins are unsigned. The launcher checks the GitHub release digest and trusts this repository.
+
+## Publish an update
+
+1. Replace the changed files under **mods** and bump the version in the corresponding mod.toml. Keep the existing names, paths, loader API, game build and 8-player protocol. Test locally. Never add game files, settings, logs or saves.
+2. Commit the changes and push main. Use Python 3.11+ and GitHub CLI signed in with release access. From this directory run the following with a higher pack version and your own notes.
+
+    python publish.py 1.0.1 "Describe the changes"
+
+The script packages the committed files, checks the layout and publishes a new stable GitHub release. Every pack includes all five mods. To roll back, restore the known-good files and publish a higher version. New mod slots, loader changes or game compatibility changes require launcher work.
+
+See [licenses](LICENSE.txt).

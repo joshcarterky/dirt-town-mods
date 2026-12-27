@@ -1,0 +1,27 @@
+name = "Blade Scale"
+version = "1.2"
+description = "Estimated cut tonnage and volume for the current dozer pass."
+loader = "4.1.7"
+enabled = true
+events = ["frame"]
+needs = ["PushHUD.dll"]
+
+[[setting]]
+name = "toggle"
+default = "Ctrl+F7"
+help = "Show or hide the meter on the current machine."
+
+[[setting]]
+name = "reset"
+default = "Ctrl+F8"
+help = "Clear the pass."
+
+[[setting]]
+name = "hud percent"
+default = "150"
+help = "Fallback HUD size in percent, matching the game."
+
+[[setting]]
+name = "vertical offset"
+default = "0"
+help = "Adjust placement in pixels. Positive moves down."

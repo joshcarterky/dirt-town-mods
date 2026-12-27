@@ -1,0 +1,10 @@
+name = "Big Bang"
+version = "1.0"
+description = "Load up to 10 dynamite charges at once instead of 3."
+game = ["8bc760ee0dcf"]
+loader = "4.1.7"
+
+[[site_edit]]
+file = "rock.toml"
+find = "max_charges = 3"
+replace = "max_charges = 10"

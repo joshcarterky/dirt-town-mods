@@ -1,0 +1,8 @@
+name = "Long View"
+version = "1.0"
+description = "Zoom out to 300% in vehicle chase view using the wheel or Camera distance slider."
+game = ["8bc760ee0dcf"]
+loader = "4.1.7"
+enabled = true
+events = []
+needs = ["LongView.dll"]
