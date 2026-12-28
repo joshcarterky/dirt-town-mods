@@ -1,6 +1,6 @@
 name = "True MPH"
-version = "1.1"
-description = "Measured ground speed on the machine HUD. Save each change before driving."
+version = "1.2"
+description = "Selected range maximum and green current ground speed. Save each change before driving."
 loader = "4.1.7"
 enabled = true
 events = ["frame"]
@@ -14,7 +14,7 @@ help = "auto replaces the speed when possible. badge keeps the stock HUD and add
 [[setting]]
 name = "units"
 default = "MPH"
-help = "Enter MPH, km/h or m/s for measured ground speed."
+help = "Enter MPH, km/h or m/s for both speeds."
 
 [[setting]]
 name = "decimal places"
