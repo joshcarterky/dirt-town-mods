@@ -6,11 +6,19 @@ Starting with launcher 1.4.3, open **Settings → Check mods** and approve the d
 
 | Mod | Purpose |
 | --- | --- |
-| Toolbox | In-game settings menu |
+| Toolbox | In-game settings menu with adjustable size, button position and help text |
 | Blade Scale (PushHUD) | Dozer pass estimates and HUD controls through Toolbox |
 | Long View | Adjustable vehicle chase camera zoom from 125% to 300% |
 | Big Bang | Experimental increase to 10 dynamite charges |
 | 8-player mod (big-crew) | Larger multiplayer sessions |
+
+### Toolbox 1.1
+
+Enable **Toolbox** in the Garage. On the game’s main menu, open **Toolbox** and select **Toolbox** in the mod list. Choose a value and press **Save** on that row. Changes apply immediately. To restore a setting, click **Default** and then **Save**.
+
+- **Button position** places the button on the left, center or right along the top or bottom edge. It starts at the top right.
+- **Menu size** adjusts the window from 80% to 150% of its normal size, limited by screen space. It starts at 100%.
+- **Show descriptions** controls help text under all mod settings. It starts on.
 
 ### Long View 1.1
 

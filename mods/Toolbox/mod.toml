@@ -1,8 +1,23 @@
 name = "Toolbox"
-version = "1.0"
+version = "1.1"
 description = "Browse loader mods and edit their settings from the main menu."
 game = ["8bc760ee0dcf"]
 loader = "4.1.7"
 enabled = true
 events = []
 needs = ["Toolbox.dll"]
+
+[[setting]]
+name = "button position"
+default = "Top right"
+help = "Choose where the Toolbox button sits on the main screen."
+
+[[setting]]
+name = "menu size"
+default = "100"
+help = "Resize the Toolbox window as a percentage of its normal size."
+
+[[setting]]
+name = "show descriptions"
+default = "true"
+help = "Show help text under each setting."
