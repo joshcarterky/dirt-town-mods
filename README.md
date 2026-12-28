@@ -16,14 +16,14 @@ Starting with launcher 1.4.3, open **Settings → Check mods** and approve the d
 
 Enable **Big Bang** and **Toolbox** in the launcher. Open **Toolbox → Big Bang** on the game’s main menu. Set **maximum charges** from 3 to 25, press **Save**, then restart Dirt Town with both mods enabled. Use **Default** and **Save** to return to 10. With Big Bang alone, the limit stays at 10. This setting is experimental. Live gameplay and multiplayer are unverified.
 
-### Toolbox 1.3
+### Toolbox 1.4
 
-Enable **Toolbox** in the Garage. On the game’s main menu, open **Toolbox** and select **Toolbox** in the mod list. Choose a value and press **Save** on that row. Changes apply immediately. To restore a setting, click **Default** and then **Save**.
+Enable **Toolbox** in the Garage. On the main menu, click **TOOLBOX** between **MODS** and **QUIT**, then select **Toolbox** in the mod list. Choose a value and press **Save** on that row. Changes apply immediately. To restore a setting, click **Default** and then **Save**.
 
-- **Button position** places the button on the left, center or right along the top or bottom edge. It starts at the top right.
+- **Button position** defaults to **Menu row**. The old Top right setting now uses this row automatically. Choose **Upper right** to return to that floating position. Other saved positions stay in place.
 - **Menu size** adjusts the window from 80% to 150% of its normal size, limited by screen space. It starts at 100%.
 - **Show descriptions** controls help text under all mod settings. It starts on.
-- **Button size** adjusts the main menu button from 80% to 150%. The default is 100%.
+- **Floating button size** adjusts floating buttons from 80% to 150%. In the menu row, Toolbox uses the game’s own button height and spacing.
 - **Open shortcut** opens Toolbox on the main menu. Choose F6, F9, Ctrl+F6, Ctrl+F9 or Alt+T. It starts off to avoid conflicts. The button always remains available.
 
 ### 8-player mod 1.2.0
