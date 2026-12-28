@@ -7,7 +7,7 @@ Starting with launcher 1.4.3, open **Settings → Check mods** and approve the d
 | Mod | Purpose |
 | --- | --- |
 | Toolbox | In-game settings menu with adjustable size, button position and help text |
-| Blade Scale (PushHUD) | Live blade pile estimates and HUD controls through Toolbox |
+| Blade Scale (PushHUD) | Equipment loads, blade pile estimates and Toolbox HUD controls |
 | Long View | Adjustable vehicle chase camera zoom from 125% to 300% |
 | Big Bang | Experimental dynamite limit from 3 to 25 with Toolbox |
 | 8-player mod (big-crew) | Host limits from 4 to 8 players through Toolbox |
@@ -41,7 +41,11 @@ Enable **8-player mod** and **Toolbox** in the Garage. Start Dirt Town, open **T
 
 Launching without the loader uses the defaults. Keep the same mod pack on every computer. The launcher group code identifies the build and DLL, so confirm the host limit separately.
 
-### Blade Scale 1.4
+### Blade Scale 1.5
+
+**LOAD** and **VOL** show estimated weight and volume for a recognized bed, bucket or mounted container, including supported directly towed trailers. The reading updates while stopped or reversing. **EMPTY** means a verified empty container. **NO LOAD DATA** means the meter could not read a container.
+
+The HUD starts on for seated equipment. It reads one container at a time, prioritizing the onboard container. Separate rocks and cargo outside the container are excluded. Custom equipment and additional trailers may have no reading.
 
 **PUSH** and **PILE** estimate the weight and volume of newly raised terrain connected to the blade. Approach from clear ground. The estimate refreshes ten times per second and can shrink as the pile spills. Reversing clears it. With show last enabled, **LAST** holds the previous reading for up to three seconds when stopped.
 
@@ -59,7 +63,7 @@ Enable **Blade Scale** and **Toolbox** in Garage. Open **Toolbox → Blade Scale
 | horizontal offset, vertical offset | Pixels, positive moves right or down |
 | hud percent | Fallback instrument size, 50–300, default 150 |
 
-**Ctrl+F7** toggles the meter. **Ctrl+F8** resets the terrain baseline. Use it on clear ground.
+**Ctrl+F7** toggles the meter. **Ctrl+F8** refreshes cargo or resets the terrain baseline for a blade. Reset blades on clear ground.
 
 ### Long View 1.1
 
