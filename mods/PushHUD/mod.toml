@@ -1,6 +1,6 @@
 name = "Blade Scale"
-version = "1.2"
-description = "Estimated cut tonnage and volume for the current dozer pass."
+version = "1.3"
+description = "Dozer pass weight and volume. Save each setting to apply it in game."
 loader = "4.1.7"
 enabled = true
 events = ["frame"]
@@ -24,4 +24,44 @@ help = "Fallback HUD size in percent, matching the game."
 [[setting]]
 name = "vertical offset"
 default = "0"
-help = "Adjust placement in pixels. Positive moves down."
+help = "Pixels up (-) or down (+). Stays within the screen."
+
+[[setting]]
+name = "mass unit"
+default = "tonnes"
+help = "Use tonnes for metric tonnes or US tons for short tons (2,000 lb)."
+
+[[setting]]
+name = "volume unit"
+default = "m3"
+help = "Use m3 for cubic metres or yd3 for cubic yards."
+
+[[setting]]
+name = "start visible"
+default = "on"
+help = "Use on or off. The toggle key overrides this for the current ride."
+
+[[setting]]
+name = "show material"
+default = "on"
+help = "Use on or off to display the material beside the volume."
+
+[[setting]]
+name = "show last"
+default = "on"
+help = "Use on to keep the last pass visible or off to return to zero."
+
+[[setting]]
+name = "position"
+default = "auto"
+help = "Use auto above the instruments, top left, top right, bottom left or bottom right."
+
+[[setting]]
+name = "scale percent"
+default = "100"
+help = "Meter size from 50 to 200 percent, relative to the HUD."
+
+[[setting]]
+name = "horizontal offset"
+default = "0"
+help = "Pixels left (-) or right (+). Stays within the screen."

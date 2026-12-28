@@ -20,6 +20,22 @@ Enable **Toolbox** in the Garage. On the game’s main menu, open **Toolbox** an
 - **Menu size** adjusts the window from 80% to 150% of its normal size, limited by screen space. It starts at 100%.
 - **Show descriptions** controls help text under all mod settings. It starts on.
 
+### Blade Scale 1.3
+
+Enable **Blade Scale** and **Toolbox** in Garage. Open **Toolbox → Blade Scale** on the game's main menu. Enter a value and click **Save** for each field. The HUD reads changes during play. Existing key bindings and offsets carry over.
+
+| Setting | Values |
+| --- | --- |
+| mass unit | `tonnes` (default) or `US tons` (short tons) |
+| volume unit | `m3` (default) or `yd3` |
+| start visible, show material, show last | `on` (default) or `off` for each |
+| position | `auto` above the instruments, `top left`, `top right`, `bottom left` or `bottom right` |
+| scale percent | 50–200, default 100 |
+| horizontal offset, vertical offset | Pixels, positive moves right or down |
+| hud percent | Fallback instrument size, 50–300, default 150 |
+
+**Ctrl+F7** hides or shows the meter without clearing the pass. **Ctrl+F8** resets it. The meter estimates terrain cut during a pass. Spilled material and loose rocks can affect the reading.
+
 ### Long View 1.1
 
 Enable **Long View** and **Toolbox** in the Garage. On the game’s main menu, open **Toolbox → Long View**, enter **maximum zoom percent** and click **Save**. Use 125 to 300 in steps of 5. For example, enter 200 for twice the normal camera distance. Other steps round down. Invalid entries use the 300% default.
