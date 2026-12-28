@@ -1,6 +1,6 @@
-# True MPH 1.2.2
+# True MPH 1.2.3
 
-The speed row now reserves space for the smaller unit label on narrow truck panels, even when the panel background is drawn separately.
+True MPH follows the machine you control, including trucks, dozers, excavators, loaders, graders, rollers and custom vehicles. It uses the position supplied by the loader, so no vehicle list is needed. It resets when switching vehicles and hides on foot.
 
 Dirt Town for Windows x64, Steam build 27535554. Includes Dirt Town Mod Loader 4.1.7. Toolbox is optional and installed separately.
 
@@ -16,7 +16,7 @@ Dirt Town for Windows x64, Steam build 27535554. Includes Dirt Town Mod Loader 4
 
 Drive a machine and change ranges. **MAX** on the left follows the selected range. **CURRENT** on the right shows measured ground speed in green. For example, a range marked 5.5 m/s shows 12.3 / 0.0 MPH while stopped. Both numbers use the same units and decimal setting.
 
-MAX converts the number shown by the stock range display, so its precision depends on the game. If the mod cannot read that field, a separate badge shows -- for MAX and still shows current speed. The display is local to your game. Other players do not need this plugin to see their own stock HUD.
+MAX converts the detected lower-left speed field (m/s, MPH or km/h). It assumes this field shows the range limit. Custom displays that show other data may give a different result. Very narrow panels keep their original text and use a separate badge. If the mod cannot read that field, a separate badge shows -- for MAX and still shows current speed. The display is local to your game. Other players do not need this plugin to see their own stock HUD.
 
 ## Toolbox settings
 

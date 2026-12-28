@@ -1,6 +1,6 @@
 name = "True MPH"
-version = "1.2.2"
-description = "Selected range maximum and green current ground speed. Save each change before driving."
+version = "1.2.3"
+description = "Green ground speed for the vehicle you drive. MAX uses the range speed when available."
 loader = "4.1.7"
 enabled = true
 events = ["frame"]
