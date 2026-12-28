@@ -10,19 +10,30 @@ Starting with launcher 1.4.3, open **Settings → Check mods** and approve the d
 | Blade Scale (PushHUD) | Dozer pass estimates and HUD controls through Toolbox |
 | Long View | Adjustable vehicle chase camera zoom from 125% to 300% |
 | Big Bang | Experimental dynamite limit from 3 to 25 with Toolbox |
-| 8-player mod (big-crew) | Larger multiplayer sessions |
+| 8-player mod (big-crew) | Host limits from 4 to 8 players through Toolbox |
 
 ### Big Bang 1.1
 
 Enable **Big Bang** and **Toolbox** in the launcher. Open **Toolbox → Big Bang** on the game’s main menu. Set **maximum charges** from 3 to 25, press **Save**, then restart Dirt Town with both mods enabled. Use **Default** and **Save** to return to 10. With Big Bang alone, the limit stays at 10. This setting is experimental. Live gameplay and multiplayer are unverified.
 
-### Toolbox 1.2
+### Toolbox 1.3
 
 Enable **Toolbox** in the Garage. On the game’s main menu, open **Toolbox** and select **Toolbox** in the mod list. Choose a value and press **Save** on that row. Changes apply immediately. To restore a setting, click **Default** and then **Save**.
 
 - **Button position** places the button on the left, center or right along the top or bottom edge. It starts at the top right.
 - **Menu size** adjusts the window from 80% to 150% of its normal size, limited by screen space. It starts at 100%.
 - **Show descriptions** controls help text under all mod settings. It starts on.
+- **Button size** adjusts the main menu button from 80% to 150%. The default is 100%.
+- **Open shortcut** opens Toolbox on the main menu. Choose F6, F9, Ctrl+F6, Ctrl+F9 or Alt+T. It starts off to avoid conflicts. The button always remains available.
+
+### 8-player mod 1.2.0
+
+Enable **8-player mod** and **Toolbox** in the Garage. Start Dirt Town, open **Toolbox → 8-player mod** and save each change. Restart Dirt Town with both mods enabled before hosting.
+
+- **Host limit** sets the total number of players, including the host, from 4 to 8. The default is 8. A lower hosting limit leaves your guest capacity at eight.
+- **Detailed log** includes individual changes in Game.log under %LOCALAPPDATA%\8-player mod. Turn it off to keep the summary and errors.
+
+Launching without the loader uses the defaults. Keep the same mod pack on every computer. The launcher group code identifies the build and DLL, so confirm the host limit separately.
 
 ### Blade Scale 1.3
 

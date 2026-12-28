@@ -1,6 +1,17 @@
 name = "8-player mod"
-version = "1.1.0"
+version = "1.2.0"
+description = "Host up to eight players. Restart Dirt Town after saving changes. Keep Toolbox enabled to use these settings."
 loader = "4.1.7"
 game = ["8bc760ee0dcf"]
 needs = ["BigCrew.dll"]
 events = []
+
+[[setting]]
+name = "host limit"
+default = "8"
+help = "4 to 8 players including you. Only affects games you host. Guests can still join groups of up to eight."
+
+[[setting]]
+name = "detailed log"
+default = "true"
+help = "Include individual edits in Game.log. Startup status and errors are always recorded."
