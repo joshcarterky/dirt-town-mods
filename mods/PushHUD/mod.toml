@@ -1,6 +1,6 @@
 name = "Blade Scale"
-version = "1.3.1"
-description = "Dozer pass weight and volume. EST uses 1.6 t/m³ for missing density."
+version = "1.4"
+description = "Current pile estimate from raised terrain near the blade. EST uses 1.6 t/m³ for missing density."
 loader = "4.1.7"
 enabled = true
 events = ["frame"]
@@ -14,7 +14,7 @@ help = "Show or hide the meter on the current machine."
 [[setting]]
 name = "reset"
 default = "Ctrl+F8"
-help = "Clear the pass."
+help = "Reset the pile baseline on clear ground."
 
 [[setting]]
 name = "hud percent"
@@ -49,7 +49,7 @@ help = "Use on or off to display the material beside the volume."
 [[setting]]
 name = "show last"
 default = "on"
-help = "Use on to keep the last pass visible or off to return to zero."
+help = "Show the last pile estimate for up to 3 seconds when stopped. Reversing clears it."
 
 [[setting]]
 name = "position"

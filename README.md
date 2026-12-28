@@ -7,7 +7,7 @@ Starting with launcher 1.4.3, open **Settings → Check mods** and approve the d
 | Mod | Purpose |
 | --- | --- |
 | Toolbox | In-game settings menu with adjustable size, button position and help text |
-| Blade Scale (PushHUD) | Dozer pass estimates and HUD controls through Toolbox |
+| Blade Scale (PushHUD) | Live blade pile estimates and HUD controls through Toolbox |
 | Long View | Adjustable vehicle chase camera zoom from 125% to 300% |
 | Big Bang | Experimental dynamite limit from 3 to 25 with Toolbox |
 | 8-player mod (big-crew) | Host limits from 4 to 8 players through Toolbox |
@@ -39,9 +39,11 @@ Enable **8-player mod** and **Toolbox** in the Garage. Start Dirt Town, open **T
 
 Launching without the loader uses the defaults. Keep the same mod pack on every computer. The launcher group code identifies the build and DLL, so confirm the host limit separately.
 
-### Blade Scale 1.3.1
+### Blade Scale 1.4
 
-PUSH and LAST keep showing tonnage when some material densities are missing. **EST** means the meter assumed 1.6 t/m� for just the unknown volume. Rock can weigh more. The meter totals terrain cut during the pass and cannot measure how much remains against the blade.
+**PUSH** and **PILE** estimate the weight and volume of newly raised terrain connected to the blade. Approach from clear ground. The estimate refreshes ten times per second and can shrink as the pile spills. Reversing clears it. With show last enabled, **LAST** holds the previous reading for up to three seconds when stopped.
+
+**NO PILE DATA** means ground was cut without a measurable mound. Zero means no pile was detected. Loose particles, detached rocks, pre-existing piles and the actual blade angle may be missed. **EST** means unknown layers used 1.6 t/m³. Live calibration is pending.
 
 Enable **Blade Scale** and **Toolbox** in Garage. Open **Toolbox → Blade Scale** on the game's main menu. Choose a value and click **Save** for each field. The HUD reads changes during play. Existing key bindings and offsets carry over.
 
@@ -55,7 +57,7 @@ Enable **Blade Scale** and **Toolbox** in Garage. Open **Toolbox → Blade Scale
 | horizontal offset, vertical offset | Pixels, positive moves right or down |
 | hud percent | Fallback instrument size, 50–300, default 150 |
 
-**Ctrl+F7** hides or shows the meter without clearing the pass. **Ctrl+F8** resets it. The meter estimates terrain cut during a pass. Spilled material and loose rocks can affect the reading.
+**Ctrl+F7** toggles the meter. **Ctrl+F8** resets the terrain baseline. Use it on clear ground.
 
 ### Long View 1.1
 
