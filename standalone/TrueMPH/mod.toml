@@ -1,0 +1,22 @@
+name = "True MPH"
+version = "1.1"
+description = "Measured ground speed on the machine HUD. Save each change before driving."
+loader = "4.1.7"
+enabled = true
+events = ["frame"]
+needs = ["TrueMPH.dll"]
+
+[[setting]]
+name = "display"
+default = "auto"
+help = "auto replaces the speed when possible. badge keeps the stock HUD and adds a separate reading. off restores the stock HUD."
+
+[[setting]]
+name = "units"
+default = "MPH"
+help = "Enter MPH, km/h or m/s for measured ground speed."
+
+[[setting]]
+name = "decimal places"
+default = "1"
+help = "Enter 0 for whole numbers, 1 for tenths or 2 for hundredths."

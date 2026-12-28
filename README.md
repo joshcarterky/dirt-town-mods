@@ -14,6 +14,10 @@ Starting with launcher 1.4.3, open **Settings → Check mods** and approve the d
 
 Back up saves before trying experimental mods. Use matching versions with friends. These native plugins are unsigned. The launcher checks the GitHub release digest and trusts this repository.
 
+## Standalone mods
+
+[True MPH 1.1](https://github.com/joshcarterky/dirt-town-mods/releases/tag/true-mph-v1.1) displays measured ground speed. Download **True-MPH-1.1.zip** separately from the launcher pack. Open **Toolbox → True MPH** to set the display mode, units and decimal places. See the [install and upgrade guide](standalone/TrueMPH/README.md).
+
 ## Publish an update
 
 1. Replace the changed files under **mods** and bump the version in the corresponding mod.toml. Keep the existing names, paths, loader API, game build and 8-player protocol. Test locally. Never add game files, settings, logs or saves.
