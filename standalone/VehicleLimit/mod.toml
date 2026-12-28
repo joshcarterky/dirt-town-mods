@@ -1,0 +1,13 @@
+name = "Big Fleet"
+version = "1.0"
+description = "Raise the site vehicle limit from 20 to 50."
+game = ["8bc760ee0dcf"]
+loader = "4.1.7"
+enabled = true
+events = []
+needs = ["VehicleLimit.dll"]
+
+[[setting]]
+name = "site limit"
+default = "50"
+help = "Whole number from 20 to 50. Invalid values use 50. Match the host and restart Dirt Town after saving. Return surplus vehicles before lowering."
