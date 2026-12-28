@@ -39,7 +39,9 @@ Enable **8-player mod** and **Toolbox** in the Garage. Start Dirt Town, open **T
 
 Launching without the loader uses the defaults. Keep the same mod pack on every computer. The launcher group code identifies the build and DLL, so confirm the host limit separately.
 
-### Blade Scale 1.3
+### Blade Scale 1.3.1
+
+PUSH and LAST keep showing tonnage when some material densities are missing. **EST** means the meter assumed 1.6 t/m³ for just the unknown volume. Rock can weigh more. The meter totals terrain cut during the pass and cannot measure how much remains against the blade.
 
 Enable **Blade Scale** and **Toolbox** in Garage. Open **Toolbox â†’ Blade Scale** on the game's main menu. Choose a value and click **Save** for each field. The HUD reads changes during play. Existing key bindings and offsets carry over.
 
