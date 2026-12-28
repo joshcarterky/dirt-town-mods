@@ -69,7 +69,7 @@ Back up saves before trying experimental mods. Use matching versions with friend
 
 ## Standalone mods
 
-[Big Fleet 1.0](https://github.com/joshcarterky/dirt-town-mods/releases/tag/big-fleet-v1.0) raises the site vehicle limit from 20 to 50. Download **Big-Fleet-1.0.zip** separately. Set the limit in Toolbox and restart the game. Live gameplay and multiplayer are unverified. See the [installation guide](standalone/VehicleLimit/README.md).
+[Big Fleet 1.0.1](https://github.com/joshcarterky/dirt-town-mods/releases/tag/big-fleet-v1.0.1) raises the site vehicle limit from 20 to 50. Download **Big-Fleet-1.0.1.zip** separately. Set the limit in Toolbox and restart the game. Live gameplay and multiplayer are unverified. See the [installation guide](standalone/BigFleet/README.md).
 
 [Crew Stats 1.1](https://github.com/joshcarterky/dirt-town-mods/releases/tag/crew-stats-v1.1) shows the player list, ping, jitter and connection route. Download **Crew-Stats-1.1.zip** separately and press **Ctrl+F6** on a site. Open **Toolbox > Crew Stats** to customize the panel. See the [install and upgrade guide](standalone/CrewStats/README.md).
 
