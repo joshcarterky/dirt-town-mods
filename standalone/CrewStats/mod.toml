@@ -1,0 +1,43 @@
+name = "Crew Stats"
+version = "1.1"
+description = "In-game player list with ping, jitter and connection details."
+game = ["8bc760ee0dcf"]
+loader = "4.1.7"
+enabled = true
+events = ["frame"]
+needs = ["CrewStats.dll"]
+
+[[setting]]
+name = "toggle"
+default = "Ctrl+F6"
+help = "Show or hide the player list while on a site."
+
+[[setting]]
+name = "start visible"
+default = "off"
+help = "Show the list when entering a site. Use on or off."
+
+[[setting]]
+name = "scale percent"
+default = "100"
+help = "Panel size from 75 to 150 percent. Fits within the screen."
+
+[[setting]]
+name = "position"
+default = "center"
+help = "Use left, center or right."
+
+[[setting]]
+name = "refresh ms"
+default = "500"
+help = "Time between network readings in milliseconds, 250 to 3000."
+
+[[setting]]
+name = "show jitter"
+default = "on"
+help = "Show ping variation in milliseconds. Use on or off."
+
+[[setting]]
+name = "show route"
+default = "on"
+help = "Show local, direct or relay. Use on or off."
