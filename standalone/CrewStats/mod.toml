@@ -1,6 +1,6 @@
 name = "Crew Stats"
-version = "1.1"
-description = "In-game player list with ping, jitter and connection details."
+version = "1.3"
+description = "Player roster with configurable network stats. F6 opens the clipboard."
 game = ["8bc760ee0dcf"]
 loader = "4.1.7"
 enabled = true
@@ -9,7 +9,7 @@ needs = ["CrewStats.dll"]
 
 [[setting]]
 name = "toggle"
-default = "Ctrl+F6"
+default = "F6"
 help = "Show or hide the player list while on a site."
 
 [[setting]]
@@ -20,7 +20,7 @@ help = "Show the list when entering a site. Use on or off."
 [[setting]]
 name = "scale percent"
 default = "100"
-help = "Panel size from 75 to 150 percent. Fits within the screen."
+help = "75 to 150 percent of the game UI scale. Fits within the screen."
 
 [[setting]]
 name = "position"
@@ -41,3 +41,58 @@ help = "Show ping variation in milliseconds. Use on or off."
 name = "show route"
 default = "on"
 help = "Show local, direct or relay. Use on or off."
+
+[[setting]]
+name = "use defaults"
+default = "off"
+help = "On uses the default layout, visibility and refresh rate. Off restores your saved choices. Your hotkey stays active."
+
+[[setting]]
+name = "show lag"
+default = "on"
+help = "Show game synchronization lag in milliseconds, separate from ping."
+
+[[setting]]
+name = "show loss"
+default = "on"
+help = "Show the percentage of fast updates lost on each link."
+
+[[setting]]
+name = "show backoff"
+default = "off"
+help = "Show the game update interval multiplier. Higher values mean less frequent updates."
+
+[[setting]]
+name = "show summary"
+default = "on"
+help = "Count the direct and relayed connections your game reports."
+
+[[setting]]
+name = "compact rows"
+default = "off"
+help = "Reduce the space between players."
+
+[[setting]]
+name = "hold to show"
+default = "off"
+help = "Hold the shortcut to view the roster. Overrides start visible."
+
+[[setting]]
+name = "show slots"
+default = "on"
+help = "Include the in-game slot number beside each name."
+
+[[setting]]
+name = "color ping"
+default = "on"
+help = "Green below 80 ms, amber below 150 ms and red above. Off uses plain ink."
+
+[[setting]]
+name = "show role"
+default = "on"
+help = "Show host and guest labels."
+
+[[setting]]
+name = "show ping"
+default = "on"
+help = "Show round-trip time in milliseconds."
