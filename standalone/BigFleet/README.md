@@ -1,10 +1,12 @@
-# Big Fleet 1.0.1
+# Big Fleet 1.0.2
 
 Raises the per-site vehicle cap from 20 to 50 in Dirt Town 0.2.0 for Windows x64, Steam build 27535554 (8bc760ee0dcf). Parked tools, vehicle exemptions and pricing rules stay the same.
 
+Version 1.0.2 fixes an illegal-instruction crash on CPUs without AVX-512.
+
 ### Dirt Town Mod Launcher
 
-Open Settings, click Check mods, then download Big Fleet v1.0.1 in the Garage and enable it. If v1.0 reported "Wrong standalone mod folder", just refresh and retry. The failed download did not install anything.
+Open Settings, click Check mods, then download Big Fleet v1.0.2 in the Garage and enable it. If v1.0 reported "Wrong standalone mod folder", just refresh and retry. The failed download did not install anything.
 
 ### Manual installation
 

@@ -16,7 +16,9 @@ Starting with launcher 1.4.3, open **Settings → Check mods** and approve the d
 
 Enable **Big Bang** and **Toolbox** in the launcher. Open **Toolbox → Big Bang** on the game’s main menu. Set **maximum charges** from 3 to 25, press **Save**, then restart Dirt Town with both mods enabled. Use **Default** and **Save** to return to 10. With Big Bang alone, the limit stays at 10. This setting is experimental. Live gameplay and multiplayer are unverified.
 
-### Toolbox 1.5
+### Toolbox 1.5.1
+
+This update fixes an illegal-instruction crash on CPUs without AVX-512.
 
 Every editable setting now has a dropdown. Pick a value and click **Save** on that row. Choose **Custom...** where available for exact offsets, sizes, refresh intervals or key bindings. **Undo** discards your unsaved edit. Existing settings stay in place until you save a change.
 
@@ -69,7 +71,7 @@ Back up saves before trying experimental mods. Use matching versions with friend
 
 ## Standalone mods
 
-[Big Fleet 1.0.1](https://github.com/joshcarterky/dirt-town-mods/releases/tag/big-fleet-v1.0.1) raises the site vehicle limit from 20 to 50. Download **Big-Fleet-1.0.1.zip** separately. Set the limit in Toolbox and restart the game. Live gameplay and multiplayer are unverified. See the [installation guide](standalone/BigFleet/README.md).
+[Big Fleet 1.0.2](https://github.com/joshcarterky/dirt-town-mods/releases/tag/big-fleet-v1.0.2) raises the site vehicle limit from 20 to 50. Download **Big-Fleet-1.0.2.zip** separately. Set the limit in Toolbox and restart the game. Live gameplay and multiplayer are unverified. See the [installation guide](standalone/BigFleet/README.md).
 
 [Crew Stats 1.1](https://github.com/joshcarterky/dirt-town-mods/releases/tag/crew-stats-v1.1) shows the player list, ping, jitter and connection route. Download **Crew-Stats-1.1.zip** separately and press **Ctrl+F6** on a site. Open **Toolbox > Crew Stats** to customize the panel. See the [install and upgrade guide](standalone/CrewStats/README.md).
 

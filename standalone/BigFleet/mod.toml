@@ -1,5 +1,5 @@
 name = "Big Fleet"
-version = "1.0.1"
+version = "1.0.2"
 description = "Raise the site vehicle limit from 20 to 50."
 game = ["8bc760ee0dcf"]
 loader = "4.1.7"
