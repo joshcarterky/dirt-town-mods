@@ -16,7 +16,9 @@ Starting with launcher 1.4.3, open **Settings → Check mods** and approve the d
 
 Enable **Big Bang** and **Toolbox** in the launcher. Open **Toolbox → Big Bang** on the game’s main menu. Set **maximum charges** from 3 to 25, press **Save**, then restart Dirt Town with both mods enabled. Use **Default** and **Save** to return to 10. With Big Bang alone, the limit stays at 10. This setting is experimental. Live gameplay and multiplayer are unverified.
 
-### Toolbox 1.4
+### Toolbox 1.4.1
+
+Update Toolbox before starting Dirt Town. Version 1.4.1 fixes a startup stack overflow on game threads with small stacks. The menu layout and saved preferences are unchanged.
 
 Enable **Toolbox** in the Garage. On the main menu, click **TOOLBOX** between **MODS** and **QUIT**, then select **Toolbox** in the mod list. Choose a value and press **Save** on that row. Changes apply immediately. To restore a setting, click **Default** and then **Save**.
 
