@@ -8,9 +8,15 @@ Starting with launcher 1.4.3, open **Settings → Check mods** and approve the d
 | --- | --- |
 | Toolbox | In-game settings menu |
 | Blade Scale (PushHUD) | Dozer pass estimates and HUD controls through Toolbox |
-| Long View | Vehicle chase camera zoom up to 300% |
+| Long View | Adjustable vehicle chase camera zoom from 125% to 300% |
 | Big Bang | Experimental increase to 10 dynamite charges |
 | 8-player mod (big-crew) | Larger multiplayer sessions |
+
+### Long View 1.1
+
+Enable **Long View** and **Toolbox** in the Garage. On the game’s main menu, open **Toolbox → Long View**, enter **maximum zoom percent** and click **Save**. Use 125 to 300 in steps of 5. For example, enter 200 for twice the normal camera distance. Other steps round down. Invalid entries use the 300% default.
+
+Scroll in third-person vehicle view or open Camera distance to apply the new limit. Cab view is unchanged. Long View also runs without Toolbox.
 
 Back up saves before trying experimental mods. Use matching versions with friends. These native plugins are unsigned. The launcher checks the GitHub release digest and trusts this repository.
 

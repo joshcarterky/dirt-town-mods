@@ -1,8 +1,13 @@
 name = "Long View"
-version = "1.0"
+version = "1.1"
 description = "Zoom out to 300% in vehicle chase view using the wheel or Camera distance slider."
 game = ["8bc760ee0dcf"]
 loader = "4.1.7"
 enabled = true
 events = []
 needs = ["LongView.dll"]
+
+[[setting]]
+name = "maximum zoom percent"
+default = "300"
+help = "Enter 125 to 300 in steps of 5. Save, then scroll in chase view or open Camera distance. Other steps round down. Invalid entries use 300."
