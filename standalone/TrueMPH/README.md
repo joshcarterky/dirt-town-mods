@@ -1,11 +1,15 @@
-# True MPH 1.2
+# True MPH 1.2.2
+
+The speed row now reserves space for the smaller unit label on narrow truck panels, even when the panel background is drawn separately.
 
 Dirt Town for Windows x64, Steam build 27535554. Includes Dirt Town Mod Loader 4.1.7. Toolbox is optional and installed separately.
 
 ## Install or update
 
+**Pitstop** users can close the game and update True MPH in the Garage. For a manual installation, follow the steps below.
+
 1. Close Dirt Town and extract the entire ZIP outside the game folder.
-2. If upgrading from 1.0 or 1.1, move the old mods\TrueMPH folder outside the game directory as a backup. Keep mod_configs and the matching loader in place.
+2. If upgrading from an earlier version, move the old mods\TrueMPH folder outside the game directory as a backup. Keep mod_configs and the matching loader in place.
 3. Run Install.cmd for D:\SteamLibrary\steamapps\common\Dirt Town. For another library run .\Install.ps1 -Game "your Dirt Town folder" in PowerShell. The installer stops if a different version.dll is present or the mod is already installed.
 
 ## Reading the HUD

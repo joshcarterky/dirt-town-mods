@@ -1,5 +1,5 @@
 name = "True MPH"
-version = "1.2"
+version = "1.2.2"
 description = "Selected range maximum and green current ground speed. Save each change before driving."
 loader = "4.1.7"
 enabled = true

@@ -75,7 +75,7 @@ Back up saves before trying experimental mods. Use matching versions with friend
 
 [Crew Stats 1.3](https://github.com/joshcarterky/dirt-town-mods/releases/tag/crew-stats-v1.3) adds lag, fast update loss and a connection summary to the roster. Download **Crew-Stats-1.3.zip** separately. Press **F6** on a site. Upgrading from Ctrl+F6? Set **Toolbox > Crew Stats > toggle** to **F6** and save. See the [install and upgrade guide](standalone/CrewStats/README.md).
 
-[True MPH 1.2](https://github.com/joshcarterky/dirt-town-mods/releases/tag/true-mph-v1.2) shows the selected range maximum alongside current ground speed in green. Download **True-MPH-1.2.zip** separately from the launcher pack. Open **Toolbox → True MPH** to set the display mode, units and decimal places. See the [install and upgrade guide](standalone/TrueMPH/README.md).
+[True MPH 1.2.2](https://github.com/joshcarterky/dirt-town-mods/releases/tag/true-mph-v1.2.2) shows the selected range maximum alongside current ground speed in green. Download **True-MPH-1.2.2.zip** separately from the launcher pack. Open **Toolbox → True MPH** to set the display mode, units and decimal places. See the [install and upgrade guide](standalone/TrueMPH/README.md).
 
 ## Publish an update
 
