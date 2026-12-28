@@ -9,10 +9,14 @@ Starting with launcher 1.4.3, open **Settings → Check mods** and approve the d
 | Toolbox | In-game settings menu with adjustable size, button position and help text |
 | Blade Scale (PushHUD) | Dozer pass estimates and HUD controls through Toolbox |
 | Long View | Adjustable vehicle chase camera zoom from 125% to 300% |
-| Big Bang | Experimental increase to 10 dynamite charges |
+| Big Bang | Experimental dynamite limit from 3 to 25 with Toolbox |
 | 8-player mod (big-crew) | Larger multiplayer sessions |
 
-### Toolbox 1.1
+### Big Bang 1.1
+
+Enable **Big Bang** and **Toolbox** in the launcher. Open **Toolbox → Big Bang** on the game’s main menu. Set **maximum charges** from 3 to 25, press **Save**, then restart Dirt Town with both mods enabled. Use **Default** and **Save** to return to 10. With Big Bang alone, the limit stays at 10. This setting is experimental. Live gameplay and multiplayer are unverified.
+
+### Toolbox 1.2
 
 Enable **Toolbox** in the Garage. On the game’s main menu, open **Toolbox** and select **Toolbox** in the mod list. Choose a value and press **Save** on that row. Changes apply immediately. To restore a setting, click **Default** and then **Save**.
 

@@ -1,10 +1,15 @@
 name = "Big Bang"
-version = "1.0"
-description = "Load up to 10 dynamite charges at once instead of 3."
+version = "1.1"
+description = "Choose the dynamite limit with Toolbox. Without Toolbox the limit is 10."
 game = ["8bc760ee0dcf"]
 loader = "4.1.7"
+
+[[setting]]
+name = "maximum charges"
+default = "10"
+help = "Choose 3 to 25 charges. Save, then restart Dirt Town with both Big Bang and Toolbox enabled."
 
 [[site_edit]]
 file = "rock.toml"
 find = "max_charges = 3"
-replace = "max_charges = 10"
+replace = "max_charges = 10 # BigBang"
