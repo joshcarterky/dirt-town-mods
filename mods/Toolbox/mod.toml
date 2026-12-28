@@ -1,5 +1,5 @@
 name = "Toolbox"
-version = "1.4.1"
+version = "1.5"
 description = "Browse loader mods and edit their settings from the main menu."
 game = ["8bc760ee0dcf"]
 loader = "4.1.7"

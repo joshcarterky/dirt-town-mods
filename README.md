@@ -16,9 +16,11 @@ Starting with launcher 1.4.3, open **Settings → Check mods** and approve the d
 
 Enable **Big Bang** and **Toolbox** in the launcher. Open **Toolbox → Big Bang** on the game’s main menu. Set **maximum charges** from 3 to 25, press **Save**, then restart Dirt Town with both mods enabled. Use **Default** and **Save** to return to 10. With Big Bang alone, the limit stays at 10. This setting is experimental. Live gameplay and multiplayer are unverified.
 
-### Toolbox 1.4.1
+### Toolbox 1.5
 
-Update Toolbox before starting Dirt Town. Version 1.4.1 fixes a startup stack overflow on game threads with small stacks. The menu layout and saved preferences are unchanged.
+Every editable setting now has a dropdown. Pick a value and click **Save** on that row. Choose **Custom...** where available for exact offsets, sizes, refresh intervals or key bindings. **Undo** discards your unsaved edit. Existing settings stay in place until you save a change.
+
+Update Toolbox in the launcher to get dropdowns for all five pack mods and the separately installed Crew Stats and True MPH mods. This release includes the 1.4.1 startup crash fix.
 
 Enable **Toolbox** in the Garage. On the main menu, click **TOOLBOX** between **MODS** and **QUIT**, then select **Toolbox** in the mod list. Choose a value and press **Save** on that row. Changes apply immediately. To restore a setting, click **Default** and then **Save**.
 
@@ -39,7 +41,7 @@ Launching without the loader uses the defaults. Keep the same mod pack on every 
 
 ### Blade Scale 1.3
 
-Enable **Blade Scale** and **Toolbox** in Garage. Open **Toolbox → Blade Scale** on the game's main menu. Enter a value and click **Save** for each field. The HUD reads changes during play. Existing key bindings and offsets carry over.
+Enable **Blade Scale** and **Toolbox** in Garage. Open **Toolbox → Blade Scale** on the game's main menu. Choose a value and click **Save** for each field. The HUD reads changes during play. Existing key bindings and offsets carry over.
 
 | Setting | Values |
 | --- | --- |
@@ -55,7 +57,7 @@ Enable **Blade Scale** and **Toolbox** in Garage. Open **Toolbox → Blade Scale
 
 ### Long View 1.1
 
-Enable **Long View** and **Toolbox** in the Garage. On the game’s main menu, open **Toolbox → Long View**, enter **maximum zoom percent** and click **Save**. Use 125 to 300 in steps of 5. For example, enter 200 for twice the normal camera distance. Other steps round down. Invalid entries use the 300% default.
+Enable **Long View** and **Toolbox** in the Garage. On the game’s main menu, open **Toolbox → Long View**, choose **maximum zoom percent** and click **Save**. Use 125 to 300 in steps of 5. For example, choose 200 for twice the normal camera distance. Other steps round down. Invalid entries use the 300% default.
 
 Scroll in third-person vehicle view or open Camera distance to apply the new limit. Cab view is unchanged. Long View also runs without Toolbox.
 
