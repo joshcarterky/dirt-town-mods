@@ -12,9 +12,9 @@ Starting with launcher 1.4.3, open **Settings → Check mods** and approve the d
 | Big Bang | Experimental dynamite limit from 3 to 25 with Toolbox |
 | 8-player mod (big-crew) | Host limits from 4 to 8 players through Toolbox |
 
-### Big Bang 1.1
+### Big Bang 2.0
 
-Enable **Big Bang** and **Toolbox** in the launcher. Open **Toolbox → Big Bang** on the game’s main menu. Set **maximum charges** from 3 to 25, press **Save**, then restart Dirt Town with both mods enabled. Use **Default** and **Save** to return to 10. With Big Bang alone, the limit stays at 10. This setting is experimental. Live gameplay and multiplayer are unverified.
+Requires launcher 1.4.13 or later. Big Bang 2.0 uses a native DLL for solo and host play on build 27535554. It replaces the old rock.toml edit and keeps existing profiles. Enable Big Bang in Garage. In Toolbox, choose 3 to 25 charges (default 10), save and restart Dirt Town. Guests keep normal limits. Check Logs > Mod loader for the active limit. Multiplayer synchronization is experimental. Test on a spare site.
 
 ### Toolbox 1.5.1
 

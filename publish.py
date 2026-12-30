@@ -13,7 +13,7 @@ gh = shutil.which("gh") or r"C:\Program Files\GitHub CLI\gh.exe"
 asset = "DirtTown-Mods-27535554.zip"
 folders = {"BigBang", "LongView", "PushHUD", "Toolbox", "big-crew"}
 files = {f"mods/{folder}/mod.toml" for folder in folders}
-files.update(["mods/LongView/LongView.dll", "mods/PushHUD/PushHUD.dll",
+files.update(["mods/BigBang/BigBang.dll", "mods/LongView/LongView.dll", "mods/PushHUD/PushHUD.dll",
               "mods/Toolbox/Toolbox.dll", "mods/big-crew/BigCrew.dll", "LICENSE.txt"])
 
 
