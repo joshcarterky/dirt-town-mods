@@ -1,0 +1,18 @@
+name = "The Last Frontier | Career"
+version = "1.0.0"
+description = "Installs the Haines map in Your Sites on first launch. F8 opens the guide. Windows x64, build 27535554."
+game = ["8bc760ee0dcf"]
+loader = "4.1.7"
+enabled = true
+events = ["frame"]
+needs = ["Frontier.dll"]
+
+[[setting]]
+name = "field guide"
+default = "F8"
+help = "Toggle the Haines career journal."
+
+[[setting]]
+name = "navigation"
+default = "Ctrl+G"
+help = "Show or hide the pinned objective when the journal is closed."
